@@ -1,0 +1,24 @@
+{
+  "name": "Zinfinite Logistics Dispatch Board",
+  "short_name": "Zinfinite Dispatch",
+  "description": "Dispatch command center for Zinfinite Logistics LLC.",
+  "theme_color": "#58C162",
+  "background_color": "#DCE8D8",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
